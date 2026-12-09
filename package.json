@@ -1,0 +1,14 @@
+{
+  "name": "sibyl-vilden",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "journal": "node runtime/commit-journal.js",
+    "test:zod": "node runtime/zod-mock.js",
+    "build:vilden": "node runtime/build-vilden-modelfile.js"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  }
+}

@@ -29,3 +29,7 @@ ollama create sibyl -f sibyl/Modelfile
 
 The journal command appends one timestamped entry; it does not run Git.
 Rebuild Vilden's Modelfile after changing any context file. Use `npm run build:vilden -- --check` to check for drift.
+
+## Sibyl runner
+
+A model-independent runner can create traceable research drafts using an explicitly chosen hosted API or Ollama. It does not search the web or verify sources. See [Sibyls körmotor](runtime/SIBYL-RUNNER.md) for setup, limits and tests.

@@ -2,7 +2,10 @@
 id: FCM-SIBYL-DEMO-002
 owner: Sibyl
 priority: P0
-status: queued
+status: in_progress
+execution_mode: HOSTED_TRANSITIONAL
+last_checkpoint: 2026-12-25
+run_state: partial_checkpoint
 created: 2026-12-24
 input: ../FCM-SIBYL-DEMO-001_Sveriges_demografiska_omstallning_2000-2040_v0.1.md
 ---
@@ -32,3 +35,7 @@ Svensk Markdown i `sibyl/research/`, med datum, versionsnummer och källa per p�
 - P1: högst tre testbara hypoteser med tydlig beslutspunkt; inga kommersiella löften.
 - Om verktyg eller åtkomst saknas, dokumentera blockeraren; skriv inte om saknade källor som om de lästs.
 - Markera status in_progress först när exekvering faktiskt startat och completed först efter verifierad leverans.
+
+## Körningslogg 2026-12-25
+
+Faktisk verktygsstödd källgranskning i ChatGPT enligt godkänt [driftbeslut](../../STATUS.md). [Delresultat och kvarstående verifiering](../FCM-SIBYL-DEMO-002_Verifiering_och_mojlighetsanalys_v0.1.md), commit `a309c268fa26453e1ad2e031de62bcd904e4b553`. Uppdraget är påbörjat och delresultatet är sparat; ingen process körs i bakgrunden. Status in_progress avser forskningsarbetets livscykel, inte en aktiv daemon. Vid återgång till den lokala runnern behöver uppdraget återköas enligt runnerns kontrakt efter avstämning. Completed först efter verifierad återstående leverans.

@@ -2,7 +2,10 @@
 id: FCM-SIBYL-SCAN-001
 owner: Sibyl
 priority: P0
-status: queued
+status: in_progress
+execution_mode: HOSTED_TRANSITIONAL
+last_checkpoint: 2026-12-25
+run_state: partial_checkpoint
 created: 2026-12-24
 input: ../FCM_Sibyl_Researchbrief_2026-12-24.md
 ---
@@ -28,3 +31,7 @@ För högst tre prioriterade möjligheter: användare, problem och nuläge, konk
 Skriv svensk Markdown i `sibyl/research/` med datum, versionsnummer, källregister, publicerings- och åtkomstdatum, faktiska observationer, slutsatser, motargument och öppna frågor. Föreslagen fil: `FCM-SIBYL-SCAN-001_Verifiering_och_mojligheter_v0.1.md`. Ange per P0-punkt verifierad, delvis verifierad eller blockerad, med konkret skäl och nästa steg. Ange kod-, data-, modell- och standardlicenser separat; markera okända villkor. Ändra inte basrapporten eller modellkonfigurationen. Spara inte personuppgifter eller arbetsgivarens interna material.
 
 Status är queued tills faktisk körning kan bekräftas. Sätt in_progress först vid faktisk exekvering och completed först efter verifierad leverans.
+
+## Körningslogg 2026-12-25
+
+Faktisk verktygsstödd källgranskning i ChatGPT enligt godkänt [driftbeslut](../../STATUS.md). [Delresultat och kvarstående verifiering](../FCM-SIBYL-SCAN-001_Verifiering_och_mojligheter_v0.1.md), commit `865fb35fca03ea422b157d6c030c1a953565fd4e`. Uppdraget är påbörjat och delresultatet är sparat; ingen process körs i bakgrunden. Status in_progress avser forskningsarbetets livscykel, inte en aktiv daemon. Vid återgång till den lokala runnern behöver uppdraget återköas enligt runnerns kontrakt efter avstämning. Completed först efter verifierad återstående leverans.
